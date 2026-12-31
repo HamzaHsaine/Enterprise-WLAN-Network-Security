@@ -64,11 +64,6 @@ The topology includes two main environments:
 
 ![Enterprise WLAN Topology](Network-Topology.png)
 
-## 📁 Project Files
-
-- `prj_WLAN.pka` – Cisco Packet Tracer project file.
-- `Network-Topology.png` – Network architecture screenshot.
-
 ## 🛠️ Tools
 
 - Cisco Packet Tracer
